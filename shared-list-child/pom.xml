@@ -1,0 +1,16 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.example.test</groupId>
+    <artifactId>shared-list-parent</artifactId>
+    <version>1.0.0</version>
+    <relativePath>../shared-list-parent/pom.xml</relativePath>
+  </parent>
+  <artifactId>shared-list-child</artifactId>
+  <dependencies>
+    <dependency>
+      <groupId>commons-fileupload</groupId>
+      <artifactId>commons-fileupload</artifactId>
+    </dependency>
+  </dependencies>
+</project>

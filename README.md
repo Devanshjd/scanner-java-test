@@ -8,4 +8,6 @@ Old packages on purpose, to test what security scanners read. Do not use this in
 | `pom.xml` | gson 2.8.5, version set in a property |
 | `fixed-version/pom.xml` | commons-io 2.6 |
 | `property-version/pom.xml` | commons-text 1.9, version set in a property |
+| `shared-list-same-file/pom.xml` | commons-beanutils 1.9.3, version in `dependencyManagement` |
+| `shared-list-child/pom.xml` | commons-fileupload 1.4, version in the parent file `shared-list-parent/pom.xml` |
 | `gradle-lock/gradle.lockfile` | jackson-databind 2.9.10 |
